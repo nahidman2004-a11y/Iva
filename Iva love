@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Iva ❤️</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff7e5f,#feb47b);
+    font-family:Arial,sans-serif;
+}
+.box{
+    text-align:center;
+    color:white;
+}
+button{
+    padding:12px 30px;
+    border:none;
+    border-radius:25px;
+    background:#ff4da6;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+<div class="box">
+    <h1>Will you forever be mine?</h1>
+    <h2>Iva 💖</h2>
+    <p>From: Nahid</p>
+    <button onclick="love()">Yes</button>
+</div>
+
+<script>
+function love(){
+    alert("Yay! ❤️ I love you, Iva!");
+}
+</script>
+</body>
+</html>
